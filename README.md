@@ -144,3 +144,5 @@ Ordem de Resolução de Expressões:
 
 ![1795966567016.jpg](https://github.com/user-attachments/assets/83e1ccb3-5d9e-4850-9d89-65ac7d803f40)
 
+## Operadores Relacionais
+
